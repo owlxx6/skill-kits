@@ -40,7 +40,7 @@ Preserve local edits first, then use the repository/worktree assigned to Claude:
 
 If pull --ff-only cannot advance, inspect both histories and merge deliberately. Never reset away unpushed work. Resolve conflicts preserving license work and Build Room. Commit resolutions and push the feature branch normally.
 
-Read AGENTS.md, this file, LAUNCH-PLAN.md and LICENSE-RESOLUTION.md. Verify the accepted baseline is an ancestor:
+Read this file, LAUNCH-PLAN.md and LICENSE-RESOLUTION.md. Verify the accepted baseline is an ancestor:
 
     git merge-base --is-ancestor origin/integration/validated-sprints HEAD
 
@@ -48,7 +48,7 @@ Exit zero means the branch contains the accepted baseline. Report that result an
 
 ## Sync state
 
-Prepared locally on Lenovo. Remote publication and the Mac fetch/merge need separate verification. Repeat the AGENTS.md checklist after every validated sprint.
+Prepared locally on Lenovo. Remote publication and the Mac fetch/merge need separate verification.
 
 
 ## Public license information follow-up

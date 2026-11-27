@@ -108,4 +108,4 @@ The catalog order is displayed as selection order, not an asserted dependency/in
 Verified: 276 existing tests, typecheck, site build and site:verify. A DOM interaction check covered selection, install switching and clipboard content, search/clear, no-JavaScript content and theme state. Browser preview connection failed from the tool environment; actual desktop/mobile visual review remains pending.
 The existing one-line Windows test-fixture path fix is included in this worktree.
 No account backend or subscription system is part of this implementation. Accounts are an agreed future milestone. Billing remains exploratory.
-\nThe owner accepted the homepage on 2026-11-16 and requested synchronization after every validated sprint. Follow AGENTS.md and docs/SPRINT-STATUS.md for the accepted baseline and cross-machine handoff.\n
+\nThe owner accepted the homepage on 2026-11-16 and requested synchronization after every validated sprint. Follow docs/SPRINT-STATUS.md for the accepted baseline and cross-machine handoff.\n
